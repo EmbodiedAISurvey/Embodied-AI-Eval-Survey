@@ -139,6 +139,7 @@ NOTE: As we cannot update the arXiv paper in real time, please refer to this rep
 25. MVBench: A Comprehensive Multi-modal Video Understanding Benchmark. Li et al. CVPR 2024. [[paper](https://openaccess.thecvf.com/content/CVPR2024/html/Li_MVBench_A_Comprehensive_Multi-modal_Video_Understanding_Benchmark_CVPR_2024_paper.html)][[code](https://github.com/OpenGVLab/Ask-Anything)]
 26. Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis. Fu et al. CVPR 2025. [[paper](https://openaccess.thecvf.com/content/CVPR2025/html/Fu_Video-MME_The_First-Ever_Comprehensive_Evaluation_Benchmark_of_Multi-modal_LLMs_in_CVPR_2025_paper.html)][[projectpage](https://video-mme.github.io/)]
 27. A Very Big Video Reasoning Suite. Wang  et al. NeurIPS 2023. [[paper](https://arxiv.org/pdf/2602.20159)][[projectpage](https://video-reason.com/)]
+28. GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents. Yunzhe Wang et al. ACL 2026. [[paper](https://aclanthology.org/2026.acl-long.1585/)][[projectpage](https://hats-ict.github.io/gameplayqa/)][[code](https://github.com/HATS-ICT/GameplayQA)][[data](https://huggingface.co/datasets/wangyz1999/GameplayQA)]
 
 ### Task Planning and Decision-Making <a id="task-planning-and-decision-making"></a>
 #### Long-Horizon Dependency and Episodic Memory
